@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astha Kale - Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Astha Kale</h1>
+        <p id="welcomeText">Welcome to my portfolio!</p>
+        <p>Student | Beginner Web Developer</p>
+        <nav>
+            <a href="#about">About</a> | <a href="#skills">Skills</a> | <a href="#contact">Contact</a>
+        </nav>
+        <br>
+        <button onclick="toggleDarkMode()"> 🌙 Dark Mode </button>
+        <hr>
+    </header>
+    <main>
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="images/profile.jpeg" alt="Profile Picture" width="200">
+            <p> Hello! I am Astha Kale, a student passionate about technology and web development. I enjoy learning new skills, exploring innovative ideas, and creating simple websites. </p>
+            <p> My goal is to become a skilled software developer and continue learning modern web technologies. </p>
+        </section>
+        <hr>
+        <!-- Skills -->
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript Basics</li>
+                <li>Problem Solving</li>
+                <li>Communication Skills</li>
+                <li>Teamwork</li>
+            </ul>
+        </section>
+        <hr>
+        <!-- Contact -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form id="contactForm">
+                <label for="name">Full Name</label><br>
+                <input type="text" id="name" placeholder="Enter your name" required>
+                <br><br>
+                <label for="email">Email Address</label><br>
+                <input type="email" id="email" placeholder="Enter your email" required>
+                <br><br>
+                <label for="message">Message</label><br>
+                <textarea id="message" rows="5" placeholder="Enter your message" required></textarea>
+                <br><br>
+                <button type="submit">Send Message</button>
+                <p id="formMessage"></p>
+                <br>
+            </form>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <h3>Connect With Me</h3>
+        <p> Email : <a href="mailto:asthakale@example.com"> asthakale@example.com </a> </p>
+        <p> GitHub : <a href="https://github.com/asthakale" target="_blank"> Visit GitHub </a> </p>
+        <p> LinkedIn : <a href="https://www.linkedin.com/in/asthakale" target="_blank"> Visit LinkedIn </a> </p>
+        <p> © 2026 Astha Kale. All Rights Reserved. </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
